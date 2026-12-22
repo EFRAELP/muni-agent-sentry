@@ -1,0 +1,6 @@
+# Versions get pinned in step 3, after we install and test them.
+google-genai          # Official Google Gen AI SDK (Gemini)
+sentry-sdk            # Sentry SDK: errors + tracing + AI agent monitoring
+python-dotenv         # Loads variables from .env into the environment
+fastapi               # Minimal web demo (step 7)
+uvicorn               # ASGI server that runs the FastAPI app

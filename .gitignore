@@ -12,6 +12,9 @@ __pycache__/
 *.pyc
 .pytest_cache/
 
+# --- Raw source PDFs downloaded by hand (only the .md snapshots are committed) ---
+raw_sources/
+
 # --- Local run outputs (baseline/after measurements, logs) ---
 results/
 logs/

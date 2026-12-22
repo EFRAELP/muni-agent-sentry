@@ -1,6 +1,9 @@
-# Versions get pinned in step 3, after we install and test them.
-google-genai          # Official Google Gen AI SDK (Gemini)
-sentry-sdk            # Sentry SDK: errors + tracing + AI agent monitoring
-python-dotenv         # Loads variables from .env into the environment
-fastapi               # Minimal web demo (step 7)
-uvicorn               # ASGI server that runs the FastAPI app
+# Pinned versions tested with Python 3.12 (Dec 2026).
+google-genai==3.12.0      # Official Google Gen AI SDK (Gemini models)
+sentry-sdk==3.1.0         # Sentry SDK: errors, tracing, AI agent monitoring
+python-dotenv==1.2.4      # Loads variables from .env into the environment
+rank-bm25==0.2.2          # BM25 keyword ranking for document retrieval
+
+# Added in step 7 (web demo):
+# fastapi
+# uvicorn
